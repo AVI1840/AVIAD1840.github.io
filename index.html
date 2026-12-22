@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ?v=full (old share links) -> protected full version -->
-  <script>if(/[?&]v=full\b/.test(location.search)&&!/\/full\//.test(location.pathname)){location.replace('full/'+location.hash);}</script>
+  <!-- ?v=full opens this page; only links that carry a key go to the full version -->
+  <script>if(/staticrypt_pwd/.test(location.hash)&&!/\/full\//.test(location.pathname)){location.replace('full/'+location.hash);}</script>
   <title>אביעד יצחקי | מנהיג טרנספורמציה ממשלתית ו-AI</title>
   <meta name="description" content="מנהיג בכיר בטרנספורמציה ממשלתית — ניהול תקציבי ציבורי של 700M ₪, הובלת AI ארגוני בביטוח לאומי, מייסד פורום ברק הבין-משרדי.">
   <meta name="keywords" content="אביעד יצחקי, AI ממשלתי, טרנספורמציה ממשלתית, הובלת רפורמות, אסטרטגיה ממשלתית, בינה מלאכותית בשירות הציבורי">
