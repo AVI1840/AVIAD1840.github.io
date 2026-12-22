@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- ?v=full opens this page; only links that carry a key go to the full version -->
   <script>if(/staticrypt_pwd/.test(location.hash)&&!/\/full\//.test(location.pathname)){location.replace('full/'+location.hash);}</script>
-  <title>אביעד יצחקי | מנהיג טרנספורמציה ממשלתית ו-AI</title>
-  <meta name="description" content="מנהיג בכיר בטרנספורמציה ממשלתית — ניהול תקציבי ציבורי של 700M ₪, הובלת AI ארגוני בביטוח לאומי, מייסד פורום ברק הבין-משרדי.">
+  <title>אביעד יצחקי | שדרוג מערכת ההפעלה הלאומית</title>
+  <meta name="description" content="הוביל את רפורמת ביזור הסמכויות ב-256 רשויות, יזם והקים את פורום בר&quot;ק, ומכניס AI לעבודה היומיומית של הביטוח הלאומי.">
   <meta name="keywords" content="אביעד יצחקי, AI ממשלתי, טרנספורמציה ממשלתית, הובלת רפורמות, אסטרטגיה ממשלתית, בינה מלאכותית בשירות הציבורי">
-  <meta property="og:title" content="אביעד יצחקי | מנהיג טרנספורמציה ממשלתית ו-AI">
-  <meta property="og:description" content="מנהיג בכיר בטרנספורמציה ממשלתית — ניהול תקציבי ציבורי של 700M ₪, הובלת AI ארגוני בביטוח לאומי, מייסד פורום ברק הבין-משרדי.">
+  <meta property="og:title" content="אביעד יצחקי | שדרוג מערכת ההפעלה הלאומית">
+  <meta property="og:description" content="הוביל את רפורמת ביזור הסמכויות ב-256 רשויות, יזם והקים את פורום בר&quot;ק, ומכניס AI לעבודה היומיומית של הביטוח הלאומי.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:url" content="https://avi1840.github.io/AVIAD1840.github.io/">
@@ -18,11 +18,15 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="אביעד יצחקי">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Heebo:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#1B2A4A">
+  <script>document.documentElement.className="js"</script>
   <style>
+@font-face{font-family:Heebo;src:url(fonts/hb-la.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Heebo;src:url(fonts/hb-he.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
+@font-face{font-family:Assistant;src:url(fonts/as-la.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Assistant;src:url(fonts/as-he.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
     :root {
+      --mva:#2EC4B6; --accent:#F4A261;
       --primary: #1B2A4A;
       --primary-light: #2a3d66;
       --secondary: #2EC4B6;
@@ -389,10 +393,11 @@
     @media (max-width: 700px) { .cv-preview-header { padding: 28px 22px; } .cv-preview-stats { grid-template-columns: repeat(2,1fr); } .cv-preview-actions { padding: 24px 20px; } }
 
     /* ANIMATIONS */
-    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
-    .fade-right { opacity: 0; transform: translateX(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .fade-right.visible { opacity: 1; transform: translateX(0); }
+    .js .fade-up { transform: translateY(18px); transition: transform 0.6s ease; }
+    .js .fade-up.visible { transform: none; }
+    .js .fade-right { transform: translateX(14px); transition: transform 0.6s ease; }
+    .js .fade-right.visible { transform: none; }
+    @media (prefers-reduced-motion: reduce) { .js .fade-up, .js .fade-right { transform: none; transition: none; } html { scroll-behavior: auto; } }
 
     /* ACCESSIBILITY */
     *:focus-visible { outline: 3px solid var(--secondary); outline-offset: 2px; }
@@ -404,6 +409,64 @@
       section { padding: 30px 0; }
       .hero { min-height: auto; }
     }
+
+
+.mvs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.mv{display:flex;flex-direction:column;background:linear-gradient(160deg,#1B2A4A,#0f1a2e);color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 30px rgba(15,26,46,.22);transition:transform .25s ease,box-shadow .25s ease}
+.mv:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(15,26,46,.32)}
+.mv-ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.mv-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.mv-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#1B2A4A 0%,rgba(27,42,74,.55) 24%,rgba(27,42,74,0) 55%)}
+.mv-n{position:absolute;z-index:1;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:var(--mva);color:#0f1a2e;display:flex;align-items:center;justify-content:center;font:900 20px Heebo,sans-serif}
+.mv-k{position:absolute;z-index:1;bottom:8px;right:20px;color:var(--mva);font:800 17px Heebo,sans-serif}
+.mv-b{padding:8px 20px 20px;display:flex;flex-direction:column;flex:1;text-align:right}
+.mv h3{font:800 24px/1.25 Heebo,sans-serif;color:#fff;margin:0 0 12px}
+.mv-num{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.mv-num b{font:900 42px/1 Heebo,sans-serif;color:var(--mva);white-space:nowrap}
+.mv-num span{font-size:15px;line-height:1.35;color:rgba(255,255,255,.88)}
+.mv p{font-size:16px;line-height:1.55;color:rgba(255,255,255,.82);margin:0 0 16px}
+.mv-f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 15px Heebo,sans-serif}
+.mv-s{background:rgba(255,255,255,.13);border-radius:50px;padding:5px 13px;font-size:14px;color:#fff}
+.mv-go{color:var(--mva)}
+.mv-w{margin-top:22px;flex-direction:row;align-items:center;gap:26px;padding:26px 30px;color:#fff;background:linear-gradient(120deg,#0b5f58,#1B2A4A 70%)}
+.mv-w>b{font:900 92px/1 Heebo,sans-serif;color:var(--mva);flex:0 0 auto}
+.mv-w .mv-k{position:static;display:block;margin-bottom:2px}.mv-w h3{margin-bottom:4px}.mv-w small{display:block;font:700 16px/1.4 Heebo,sans-serif;color:#fff;margin-bottom:8px}
+.mv-w p{margin-bottom:12px;max-width:760px}.mv-w>div{flex:1;text-align:right}.mv-w .mv-f{justify-content:flex-start;gap:18px;flex-wrap:wrap}
+@media(max-width:1080px){.mvs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.mvs{grid-template-columns:1fr;gap:20px}.mv-w{flex-direction:column;align-items:stretch;gap:8px;padding:22px 20px;margin-top:20px}.mv-w>div{flex:none}.mv-w>b{font-size:72px}.mv h3{font-size:26px}.mv-num b{font-size:46px}.mv-ph{aspect-ratio:16/9}}
+
+    /* V2 ADDITIONS */
+    .moves { background: var(--bg-white); }
+    .btn-primary, .btn-primary:hover { color: #14213b; }
+    .cv-preview-actions .btn-secondary { color: var(--primary); border-color: var(--primary); }
+    .hero-role { font-size: 1.02rem; color: rgba(255,255,255,0.85); margin: -6px 0 16px; }
+    .hero-sub { font-family: 'Heebo', sans-serif; font-size: 1.35rem; font-weight: 700; color: var(--cta); margin: -8px 0 16px; line-height: 1.4; }
+    .hero-tagline, .hero-challenge { color: rgba(255,255,255,0.9); }
+    .hero-block-label, .stat-label { color: rgba(255,255,255,0.88); }
+    .stat-label { font-size: 0.95rem; }
+    .stat-src { text-align: center; color: rgba(255,255,255,0.72); font-size: 0.82rem; margin-top: 22px; }
+    .stat-item { display: flex; flex-direction: column; align-items: center; } .stat-tag { margin-top: auto; }
+    .stat-label { margin-bottom: 10px; }
+    .tool-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .tool-c { background: var(--bg-white); border-radius: var(--radius-md); padding: 20px; box-shadow: var(--shadow-sm); border-top: 4px solid var(--secondary); display: flex; flex-direction: column; }
+    .tool-c h3 { font-size: 1.12rem; color: var(--primary); margin-bottom: 6px; }
+    .tool-c p { font-size: 0.95rem; line-height: 1.55; color: #4b5563; margin-bottom: 12px; }
+    .tool-c i { font-style: normal; font-size: 0.82rem; font-weight: 700; color: #0b6b63; background: #e3f6f4; border-radius: 50px; padding: 3px 11px; align-self: flex-start; margin-bottom: 10px; }
+    .tool-c a { margin-top: auto; font-weight: 700; color: #0b6b63; text-decoration: underline; text-underline-offset: 3px; }
+    .writing { background: var(--bg-white); }
+    .art-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; max-width: 1000px; margin: 0 auto 28px; }
+    .art { display: block; background: var(--bg-light); border-right: 4px solid var(--cta); border-radius: var(--radius-md); padding: 22px; transition: var(--transition); }
+    .art:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+    .art h3 { color: var(--primary); font-size: 1.2rem; margin-bottom: 6px; } .art p { color: #4b5563; font-size: 0.98rem; line-height: 1.55; }
+    .mid { text-align: center; }
+    .btn-navy { background: var(--primary); color: #fff; } .btn-navy:hover { background: var(--primary-light); }
+    .testimonial.tcomp { grid-column: 1 / -1; border-top: 4px solid var(--secondary); }
+    .testimonial.tcomp p { font-size: 1.05rem; } .testimonial.tcomp a { text-decoration: underline; text-underline-offset: 3px; }
+    .testimonial-role, .cv-preview-label, .timeline-org { color: #5b6470; }
+    .hero-photo-wrapper img { object-position: 47% 30%; }
+    .foot-note { max-width: 640px; margin: 12px auto 0; line-height: 1.6; } .footer a.fl { text-decoration: underline; margin: 0 8px; color: #fff; } .footer p { color: rgba(255,255,255,0.78); }
+    .timeline-years { color: #0b7d73; } .timeline-desc { color: #4b5563; }
+    @media (max-width: 900px) { .tool-row { grid-template-columns: repeat(2, 1fr); } }
 
     /* SMALL MOBILE (≤600px) */
     @media (max-width: 600px) {
@@ -417,6 +480,23 @@
       .hero-buttons .btn, .hero-buttons .btn-linkedin { text-align: center; justify-content: center; }
       .container { padding: 0 16px; }
       .contact-wrapper { gap: 36px; }
+      section { padding: 56px 0; }
+      .hero { padding: 84px 0 44px; min-height: 0; } .hero .container { gap: 26px; grid-template-columns: minmax(0, 1fr); }
+      .hero-photo-wrapper { width: 100%; max-width: 340px; height: 300px; }
+      .hero-title { font-size: 2.35rem; margin-bottom: 14px; } .hero-sub { font-size: 1.2rem; margin-top: 0; }
+      .hero-tagline { font-size: 1.1rem; margin-bottom: 18px; } .hero-challenge { padding: 16px; margin-bottom: 22px; }
+      .hero-block-label { font-size: 0.95rem; } .hero-value { font-size: 1.05rem; margin-bottom: 22px; }
+      .stats-bar { padding: 34px 0; } .stats-grid { gap: 12px; } .stat-item { padding: 16px 8px 14px; } .stat-number { font-size: 2.3rem; }
+      .block-card { padding: 26px 20px; } .block-card h3 { font-size: 1.3rem; } .block-card p { font-size: 1.02rem; } .block-proofs li { font-size: 0.98rem; } .block-expand-hint { font-size: 0.9rem; color: #0b6b63; font-weight: 700; }
+      .method-step h4 { font-size: 1.15rem; } .method-step p { font-size: 1rem; }
+      .timeline-years, .timeline-org, .timeline-desc { font-size: 0.95rem; } .timeline-role { font-size: 1.1rem; } .timeline-tag { font-size: 0.8rem; padding: 3px 9px; }
+      .edu-degree { font-size: 1.12rem; } .edu-school, .edu-honors { font-size: 0.98rem; }
+      .testimonial p { font-size: 1.02rem; } .testimonial-author { font-size: 0.95rem; } .testimonial-role { font-size: 0.88rem; }
+      .cv-preview-label { font-size: 0.88rem; } .footer p { font-size: 0.92rem; }
+      .tool-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 4px 16px 16px; -webkit-overflow-scrolling: touch; }
+      .tool-c { flex: 0 0 78%; scroll-snap-align: center; }
+      .art-grid { grid-template-columns: 1fr; }
+      .swipe { display: block !important; }
     }
   </style>
 </head>
@@ -429,8 +509,9 @@
     <div class="container">
       <a href="#hero" class="navbar-logo">אביעד יצחקי</a>
       <div class="navbar-links">
+        <a href="#moves">המהלכים</a>
         <a href="#blocks">יכולות ליבה</a>
-        
+        <a href="#writing">מאמרים</a>
         <a href="#timeline">ניסיון</a>
         <a href="#education">השכלה</a>
         <a href="#cv">קורות חיים</a>
@@ -451,6 +532,9 @@
   <div class="mobile-overlay" aria-hidden="true"></div>
   <div class="mobile-menu" role="navigation" aria-label="תפריט נייד">
     <a href="#hero">ראשי</a>
+    <a href="#moves">המהלכים</a>
+    <a href="#tools">הכלים</a>
+    <a href="#writing">מאמרים</a>
     <a href="#blocks">יכולות ליבה</a>
     <a href="#methodology">הדרך שלי</a>
     
@@ -461,6 +545,7 @@
     <a href="#social-proof">שותפים</a>
     <a href="#contact">צור קשר</a>
     <a href="https://www.linkedin.com/in/aviad-itzhaky-930b03254/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="en/index.html">English</a>
   </div>
 
   <main id="main-content">
@@ -470,10 +555,11 @@
       <div class="container">
         <div class="hero-content">
           <div class="hero-name">אביעד יצחקי</div>
-          <h1 class="hero-title">הובלת שינוי, אסטרטגיה ו-AI בשירות הציבורי</h1>
-          <p class="hero-tagline">מנהיג טרנספורמציה ממשלתית בכיר — תקציבים ציבוריים, AI ארגוני ורפורמות בקנה מידה לאומי</p>
+          <h1 class="hero-title">שדרוג מערכת ההפעלה הלאומית</h1>
+          <p class="hero-sub">הובלת שינוי, אסטרטגיה ו-AI בשירות הציבורי</p>
+          <p class="hero-tagline">ראש פיתוח, שותפויות ובינה מלאכותית במינהל הגמלאות, ביטוח לאומי. תקציבים ציבוריים, AI ארגוני ורפורמות בקנה מידה לאומי.</p>
           <div class="hero-challenge">
-            ניהול תקציבי ציבורי של כ-700 מיליון ₪. הובלת יוזמות AI ארגוניות בביטוח לאומי &mdash; הארגון הסוציאלי הגדול בישראל. מייסד פורום ברק &mdash; מנגנון בין-משרדי לאומי עם 12 משרדי ממשלה.
+            הובלתי את רפורמת ביזור הסמכויות ב-256 רשויות מקומיות. יזמתי והקמתי את פורום בר"ק, שולחן קבוע של 12 משרדי ממשלה וארגונים. היום אני מכניס AI לעבודה היומיומית של הביטוח הלאומי, הארגון הסוציאלי הגדול בישראל.
           </div>
           <div class="hero-blocks">
             <div class="hero-block">
@@ -512,7 +598,7 @@
         </div>
         <div class="hero-image">
           <div class="hero-photo-wrapper" role="img" aria-label="תמונה מקצועית של אביעד יצחקי">
-            <img src="images/hero-profile.jpg" alt="אביעד יצחקי - תמונה מקצועית">
+            <img src="assets/hero.jpg" alt="אביעד יצחקי - תמונה מקצועית">
           </div>
         </div>
       </div>
@@ -523,36 +609,64 @@
       <div class="container">
         <div class="stats-grid">
           <div class="stat-item fade-up">
-            <div class="stat-number"><span class="counter" data-target="700">700</span><span class="stat-suffix">M &#8362;</span></div>
-            <div class="stat-label">תקציב שנתי שנוהל והוכפל תוך 3 שנים</div>
-            <span class="stat-tag tag-budget">תקציב</span>
-          </div>
-          <div class="stat-item fade-up">
-            <div class="stat-number"><span class="counter" data-target="13">13</span></div>
-            <div class="stat-label">פרויקטי AI ודיגיטל פעילים במינהל גמלאות</div>
-            <span class="stat-tag tag-ai">AI</span>
-          </div>
-          <div class="stat-item fade-up">
-            <div class="stat-number" dir="ltr" style="justify-content: center;"><span class="counter" data-target="98">98</span><span class="stat-suffix">%</span></div>
-            <div class="stat-label">מהרשויות יישמו את רפורמת הביזור</div>
+            <div class="stat-number"><span class="counter" data-target="256">256</span><span class="stat-suffix"></span></div>
+            <div class="stat-label">רשויות מקומיות ברפורמת הביזור</div>
             <span class="stat-tag tag-reform">רפורמות</span>
           </div>
           <div class="stat-item fade-up">
-            <div class="stat-number" dir="ltr" style="justify-content: center;"><span class="counter" data-target="220">220</span><span class="stat-suffix">,000</span></div>
-            <div class="stat-label">מקבלי סיעוד שהכלים מכוונים אליהם</div>
-            <span class="stat-tag tag-ai">AI</span>
+            <div class="stat-number" dir="ltr"><span class="counter" data-target="98">98</span><span class="stat-suffix">%</span></div>
+            <div class="stat-label">מהרשויות הגישו תכנית עבודה, מול יעד של 60%</div>
+            <span class="stat-tag tag-reform">רפורמות</span>
           </div>
           <div class="stat-item fade-up">
-            <div class="stat-number"><span class="counter" data-target="30">30</span></div>
-            <div class="stat-label">מנהלים בתוכנית 4x4 שבנו 40 בוטים</div>
+            <div class="stat-number"><span class="counter" data-target="12">12</span><span class="stat-suffix"></span></div>
+            <div class="stat-label">משרדי ממשלה וארגונים בפורום בר"ק</div>
             <span class="stat-tag tag-partnerships">שותפויות</span>
           </div>
           <div class="stat-item fade-up">
-            <div class="stat-number"><span class="counter" data-target="12">12</span></div>
-            <div class="stat-label">משרדי ממשלה שותפים בפורום ברק</div>
-            <span class="stat-tag tag-strategy">אסטרטגיה</span>
+            <div class="stat-number"><span class="counter" data-target="700">700</span><span class="stat-suffix"> מיליון ₪</span></div>
+            <div class="stat-label">היקף התקציב בתפקידי ברווחה, כולל "מגן זהב" בקורונה, בקירוב</div>
+            <span class="stat-tag tag-budget">תקציב</span>
+          </div>
+          <div class="stat-item fade-up">
+            <div class="stat-number"><span class="counter" data-target="410">410</span><span class="stat-suffix"> אלף</span></div>
+            <div class="stat-label">זכאי סיעוד, הקהל שהכלים נבנים בשבילו, בקירוב</div>
+            <span class="stat-tag tag-ai">AI</span>
+          </div>
+          <div class="stat-item fade-up">
+            <div class="stat-number"><span class="counter" data-target="40">40</span><span class="stat-suffix"></span></div>
+            <div class="stat-label">אבות-טיפוס של AI שבנו כ-30 מנהלים, בקירוב</div>
+            <span class="stat-tag tag-ai">AI</span>
           </div>
         </div>
+        <p class="stat-src">מקורות: משרד הרווחה, פורום בר"ק (ינואר 2025), נתוני הביטוח הלאומי (נובמבר 2026). היקף התקציב: קורות החיים.</p>
+      </div>
+    </section>
+
+    <!-- 2B. MOVES -->
+    <section class="moves" id="moves">
+      <div class="container">
+        <h2 class="section-title fade-up">שלושה מהלכים ותשתית אחת</h2>
+        <p class="section-subtitle fade-up">ככה משדרגים מערכת הפעלה של מדינה: משרדים שעובדים יחד, רשויות שמחליטות, אדם במרכז, ונתונים ו-AI שמחזיקים את הכול.</p>
+        <div class="mvs">
+          <a class="mv" href="https://avi1840.github.io/btl-projects-2026/forum.html">
+            <div class="mv-ph"><img src="assets/vision.jpg" alt="אביעד יצחקי מציג את חזון 2030, האדם במרכז, בכנס מקצועי" loading="lazy"><span class="mv-n">1</span><span class="mv-k">שיתוף פעולה</span></div>
+            <div class="mv-b"><h3>פורום בר"ק</h3><div class="mv-num"><b>12</b><span>משרדי ממשלה וארגונים</span></div><p>בריאות, ביטוח לאומי, רווחה, רשויות וקופות חולים מתכננים יחד את היערכות המדינה להזדקנות.</p><div class="mv-f"><span class="mv-s">פעיל</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="https://avi1840.github.io/btl-projects-2026/reform.html">
+            <div class="mv-ph"><img src="assets/stage.jpg" alt="אביעד יצחקי מציג את חלוקת האחריות בין משרדי הממשלה בתחום האזרחים הוותיקים" loading="lazy"><span class="mv-n">2</span><span class="mv-k">ביזור סמכויות</span></div>
+            <div class="mv-b"><h3>רפורמת ביזור הסמכויות</h3><div class="mv-num"><b>256</b><span>רשויות מקומיות</span></div><p>ההחלטה איזה שירות לתת לאזרחים ותיקים עברה מהמשרד בירושלים אל הרשות שמכירה אותם.</p><div class="mv-f"><span class="mv-s">יושם ארצית</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="https://avi1840.github.io/btl-projects-2026/basket.html">
+            <div class="mv-ph"><img src="assets/conference.jpg" alt="אביעד יצחקי מציג את תקציב המדינה לאזרחים ותיקים בכנס AgeTech" loading="lazy"><span class="mv-n">3</span><span class="mv-k">האדם במרכז</span></div>
+            <div class="mv-b"><h3>הסל האישי</h3><div class="mv-num"><b>342</b><span>אזרחים ותיקים החלו בפיילוט</span></div><p>במקום שירות אחיד, אדם מבוגר בוחר עם מלווה את מה שיעזור לו להישאר עצמאי.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="https://avi1840.github.io/btl-projects-2026/nursing.html">
+            <div class="mv-ph"><img src="assets/speaking.jpg" alt="אביעד יצחקי מרצה בכנס AgeTech Innovation" loading="lazy"><span class="mv-n">4</span><span class="mv-k">נתונים ו-AI</span></div>
+            <div class="mv-b"><h3>סיכום תביעות סיעוד</h3><div class="mv-num"><b>240</b><span>תיקים בפיילוט השטח</span></div><p>AI קורא את התיק הרפואי ומכין סיכום ברור. הפקיד והאחות בודקים ומחליטים.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+        </div>
+        <a class="mv mv-w" href="https://avi1840.github.io/btl-projects-2026/magen.html"><b>21</b><div><span class="mv-k">איפה זה התחיל</span><h3>מגן זהב</h3><small>פרויקטים לאומיים לאזרחים ותיקים, בקורונה</small><p>21 פרויקטים שהובלתי בקורונה, מהמיפוי ועד הסל שהגיע הביתה, ותקציב שמומש במלואו. משם צמחו התקציב הגמיש, האופטימיזציה והעבודה על נתונים משותפים.</p><div class="mv-f"><span class="mv-s">פעל ארצית, 2020 עד 2022</span><span class="mv-go">לסיפור המלא &larr;</span></div></div></a>
       </div>
     </section>
 
@@ -566,17 +680,17 @@
           <div class="block-card fade-up" onclick="this.classList.toggle('expanded')">
             <div class="block-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
             <h3>תקציב וכלכלה</h3>
-            <p>שליטה מלאה בשפה של הכסף &mdash; ניהול תקציבי ענק, בניית מודלים כלכליים חדשניים, מו"מ מול אגף התקציבים</p>
+            <p>שליטה מלאה בשפה של הכסף - ניהול תקציבי ענק, בניית מודלים כלכליים חדשניים, מו"מ מול אגף התקציבים</p>
             <div class="block-proofs">
               <ul>
-                <li>ניהול תקציב 700M &#8362;</li>
-                <li>הכפלת תקציב הקהילה ב-3 שנים</li>
-                <li>אופרציית חירום 90M &#8362;</li>
+                <li>תקציב של כ-700 מיליון &#8362;, כולל "מגן זהב"</li>
+                <li>שותף להכפלת תקציב המינהל</li>
+                <li>"מגן זהב" בקורונה: 21 פרויקטים לאומיים, 90 מיליון &#8362;</li>
                 <li>גיוס 10M+ &#8362; בעמותה</li>
                 <li>TailorPath ~1M &#8362;</li>
               </ul>
             </div>
-            <div class="block-expand-hint">&#9660; לחץ לפרטים</div>
+            <div class="block-expand-hint">&#9660; לפרטים</div>
           </div>
 
           <div class="block-card fade-up" onclick="this.classList.toggle('expanded')">
@@ -587,11 +701,11 @@
               <ul>
                 <li>הקמת אגף אסטרטגיה מאפס</li>
                 <li>מסמך לאומי להזדקנות</li>
-                <li>"המקפצה" ל-400,000 אזרחים</li>
-                <li>רפורמת ביזור (החלטת ממשלה 675)</li>
+                <li>"המקפצה": מודל תעסוקה לעידן ה-AI</li>
+                <li>רפורמת הביזור (החלטת ממשלה 675)</li>
               </ul>
             </div>
-            <div class="block-expand-hint">&#9660; לחץ לפרטים</div>
+            <div class="block-expand-hint">&#9660; לפרטים</div>
           </div>
 
           <div class="block-card fade-up" onclick="this.classList.toggle('expanded')">
@@ -600,30 +714,31 @@
             <p>הובלת הטמעת AI ודיגיטל בארגונים ממשלתיים. פיתוח כלים שמייצרים תוצאות</p>
             <div class="block-proofs">
               <ul>
-                <li>13 פרויקטי AI בביטוח לאומי</li>
+                <li>17 פרויקטי AI ודיגיטל</li>
                 <li>מערכת "אמון"</li>
-                <li>דשבורד 280 רשויות</li>
-                <li>בוט חוסך 30-45 דק'</li>
-                <li>פורטל AI ל-1,500 עובדים</li>
+                <li>דשבורד פערים ל-257 רשויות</li>
+                <li>סיכום תביעות סיעוד, בפיילוט ב-6 סניפים</li>
+                <li>פורטל ידע עם 1,500+ דפים</li>
               </ul>
             </div>
-            <div class="block-expand-hint">&#9660; לחץ לפרטים</div>
+            <div class="block-expand-hint">&#9660; לפרטים</div>
           </div>
 
           <div class="block-card fade-up" onclick="this.classList.toggle('expanded')">
             <div class="block-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
             <h3>הובלת שותפויות ורפורמות</h3>
-            <p>בניית קואליציות שעובדות &mdash; ריתום שותפים מממשלה, פילנתרופיה, אקדמיה ושטח</p>
+            <p>בניית קואליציות שעובדות - ריתום שותפים מממשלה, פילנתרופיה, אקדמיה ושטח</p>
             <div class="block-proofs">
               <ul>
-                <li>פורום ברק 12 משרדים</li>
-                <li>ביזור 98%</li>
+                <li>פורום בר"ק: 12 משרדים וארגונים</li>
+                <li>98% מהרשויות הגישו תכנית בביזור</li>
                 <li>מערך הדיגיטל, ג'וינט, משרד הבריאות</li>
                 <li>כנס AI ממשלתי</li>
-                <li>30 מנהלים, 40 בוטים</li>
+                <li>כ-30 מנהלים בנו כ-40 אבות-טיפוס</li>
+                <li>ממובילי קהילת GOV AI</li>
               </ul>
             </div>
-            <div class="block-expand-hint">&#9660; לחץ לפרטים</div>
+            <div class="block-expand-hint">&#9660; לפרטים</div>
           </div>
 
         </div>
@@ -631,7 +746,7 @@
     </section>
 
     <!-- PHOTO DIVIDER: at-desk -->
-    <div class="photo-divider" style="background-image: url('images/at-desk.jpg');" role="img" aria-label="אביעד יצחקי בעבודה"></div>
+    <div class="photo-divider" style="background-image: url('assets/desk.jpg');" role="img" aria-label="אביעד יצחקי בעבודה"></div>
 
     <!-- 4. METHODOLOGY -->
     <section class="methodology" id="methodology">
@@ -652,7 +767,7 @@
           <div class="method-step fade-up">
             <div class="method-number">3</div>
             <h4>פיתוח מודל</h4>
-            <p>דאטה, AI, תקציב &mdash; הכל יחד</p>
+            <p>דאטה, AI, תקציב - הכל יחד</p>
           </div>
           <div class="method-step fade-up">
             <div class="method-number">4</div>
@@ -665,27 +780,55 @@
             <p>KPIs ברורים ושיפור מתמיד</p>
           </div>
         </div>
-        <p class="method-motto fade-up">"לא לחכות לאישורים &mdash; לבנות, להראות, לשכנע"</p>
+        <p class="method-motto fade-up">"לא לחכות לאישורים - לבנות, להראות, לשכנע"</p>
       </div>
     </section>
 
-    <!-- 5. PAST PROJECTS -->
-    
+    <!-- 5. TOOLS -->
+    <section class="live-projects" id="tools" style="background:var(--bg-light)">
+      <div class="container">
+        <h2 class="section-title fade-up">לא רק מצגות. כלים.</h2>
+        <p class="section-subtitle fade-up">כל כלי נבנה סביב בעיה אחת של אזרח, פקיד או מנהל. ליד כל אחד כתוב באיזה שלב הוא.</p>
+        <div class="tool-row">
+          <div class="tool-c"><h3>ארנק הזכויות</h3><i>פתוח לציבור</i><p>כ-102 זכויות והטבות במקום אחד, לפי פרופיל, בלי הזדהות. עלה בביטוח הלאומי באוקטובר 2026.</p></div>
+          <div class="tool-c"><h3>מיצוי 360</h3><i>אב-טיפוס</i><p>זכויות מכמה משרדים סביב אירוע חיים אחד. ראשון: משפחות לילד עם מוגבלות.</p><a href="https://avi1840.github.io/mitzui-360/" target="_blank" rel="noopener">להדגמה</a></div>
+          <div class="tool-c"><h3>מפת פערי הגמלאות</h3><i>אב-טיפוס עובד</i><p>איפה יש אנשים שלא מממשים גמלה, לפי רשות. 257 רשויות על מפה אחת, נבנה ביומיים.</p></div>
+          <div class="tool-c"><h3>מצפן התובנות</h3><i>אב-טיפוס עובד</i><p>הופך פניות של אזרחים לתובנות ניהוליות: מה חוזר, איפה נתקעים ומה לתקן.</p></div>
+          <div class="tool-c"><h3>מנוע כללים לניידות</h3><i>אב-טיפוס</i><p>מתרגם חוזרים ופסיקה לכללים, ומסביר לפקיד כל המלצה עם ציטוט.</p><a href="https://avi1840.github.io/mobility-rules-engine/" target="_blank" rel="noopener">להדגמה</a></div>
+          <div class="tool-c"><h3>4x4: מנהלים שבונים</h3><i>אבות-טיפוס</i><p>מנהלים בנו בעצמם כלי AI לבעיה אמיתית מהעבודה שלהם, בסדנאות מעשיות.</p></div>
+          <div class="tool-c"><h3>אקדמיית AI למגזר הציבורי</h3><i>פתוח לכולם</i><p>22 יחידות לימוד מעשיות בעברית, ללא עלות וללא הרשמה.</p><a href="https://avi1840.github.io/ai-academy/" target="_blank" rel="noopener">לכניסה</a></div>
+          <div class="tool-c"><h3>המקפצה</h3><i>אפיון</i><p>מודל לשימוש בדמי אבטלה כהשקעה בחזרה לעבודה בעידן ה-AI.</p></div>
+          </div>
+        <p class="swipe mid" style="display:none;color:#4b5563;font-size:.95rem">מחליקים הצידה לעוד כלים</p>
+        <div class="btl-projects-banner">
+          <div class="btl-banner-content">
+            <div class="btl-banner-title">כל הפרויקטים, במקום אחד</div>
+            <div class="btl-banner-desc" style="color:rgba(255,255,255,.88)">מהלכי הדגל, הכלים, ההכשרות וההישגים, עם דף הסבר ואינפוגרפיקה לרובם.</div>
+            <div class="btl-banner-stats">
+              <div class="btl-stat"><span class="btl-stat-num">17</span><span class="btl-stat-label" style="color:rgba(255,255,255,.85);font-size:.85rem">פרויקטים</span></div>
+              <div class="btl-stat"><span class="btl-stat-num">12</span><span class="btl-stat-label" style="color:rgba(255,255,255,.85);font-size:.85rem">כלים באוויר</span></div>
+              <div class="btl-stat"><span class="btl-stat-num">257</span><span class="btl-stat-label" style="color:rgba(255,255,255,.85);font-size:.85rem">רשויות על המפה</span></div>
+            </div>
+          </div>
+          <a class="btl-banner-cta" href="https://avi1840.github.io/btl-projects-2026/">לפורטל הפרויקטים &larr;</a>
+        </div>
+      </div>
+    </section>
 
     <!-- 7. TIMELINE -->
     <section class="timeline-section" id="timeline">
       <div class="container">
         <h2 class="section-title fade-up">ציר זמן מקצועי</h2>
-        <p class="section-subtitle fade-up" style="margin-bottom:32px">מסלול של הובלת שינוי &mdash; מיזמות עצמאית ועד מערכת לאומית</p>
+        <p class="section-subtitle fade-up" style="margin-bottom:32px">מסלול של הובלת שינוי - מיזמות עצמאית ועד מערכת לאומית</p>
 
         <div class="timeline">
           <div class="timeline-item fade-right">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="timeline-years">2025 &mdash; היום</div>
-              <div class="timeline-role">מוביל פיתוח עסקי, חדשנות ו-AI</div>
-              <div class="timeline-org">ביטוח לאומי</div>
-              <p class="timeline-desc">פרויקטי AI מובילים. הארגון הסוציאלי הגדול בישראל.</p>
+              <div class="timeline-years">2025 - היום</div>
+              <div class="timeline-role">ראש פיתוח, שותפויות ובינה מלאכותית</div>
+              <div class="timeline-org">ביטוח לאומי, מינהל הגמלאות</div>
+              <p class="timeline-desc">סיכום תביעות סיעוד בשטח, ארנק הזכויות, הסל האישי. הארגון הסוציאלי הגדול בישראל.</p>
               <div class="timeline-tags">
                 <span class="timeline-tag t-ai">AI</span>
                 <span class="timeline-tag t-budget">תקציב</span>
@@ -697,10 +840,10 @@
           <div class="timeline-item fade-right">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="timeline-years">2022 &mdash; 2024</div>
-              <div class="timeline-role">ראש אגף תכנון מדיניות ואסטרטגיה (מייסד)</div>
+              <div class="timeline-years">2022 - 2024</div>
+              <div class="timeline-role">ראש אגף תכנון מדיניות הזדקנות האוכלוסייה (מייסד)</div>
               <div class="timeline-org">משרד הרווחה</div>
-              <p class="timeline-desc">פורום ברק. רפורמת ביזור. עבודה מול ראש הממשלה ואגף התקציבים.</p>
+              <p class="timeline-desc">הקמת פורום בר"ק. הובלת רפורמת הביזור. עבודה מול משרד ראש הממשלה ואגף התקציבים.</p>
               <div class="timeline-tags">
                 <span class="timeline-tag t-strategy">אסטרטגיה</span>
                 <span class="timeline-tag t-reform">רפורמות</span>
@@ -712,10 +855,10 @@
           <div class="timeline-item fade-right">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="timeline-years">2020 &mdash; 2022</div>
-              <div class="timeline-role">ראש אגף תקציבים + אגף בכיר מחשוב</div>
+              <div class="timeline-years">2020 - 2022</div>
+              <div class="timeline-role">הקמה וניהול של מערך התקצוב והתמחור</div>
               <div class="timeline-org">משרד הרווחה</div>
-              <p class="timeline-desc">700M &#8362;. הכפלת תקציב הקהילה. אופרציית קורונה 90M &#8362;.</p>
+              <p class="timeline-desc">תקציב של כ-700 מיליון &#8362;, ובתוכו הובלת "מגן זהב" בקורונה: 21 פרויקטים לאומיים לאזרחים ותיקים, 90 מיליון &#8362;, במימוש מלא. שותף להכפלת תקציב המינהל.</p>
               <div class="timeline-tags">
                 <span class="timeline-tag t-budget">תקציב</span>
                 <span class="timeline-tag t-ai">AI</span>
@@ -727,10 +870,10 @@
           <div class="timeline-item fade-right">
             <div class="timeline-dot"></div>
             <div class="timeline-content">
-              <div class="timeline-years">2016 &mdash; 2020</div>
+              <div class="timeline-years">2016 - 2020</div>
               <div class="timeline-role">מנכ"ל ומייסד</div>
               <div class="timeline-org">"דרישה ישראל"</div>
-              <p class="timeline-desc">הקמה מאפס. 15 עובדים. גיוס 10M+ &#8362;.</p>
+              <p class="timeline-desc">הקמה מאפס. 15 עובדים. גיוס של יותר מ-10 מיליון &#8362;.</p>
               <div class="timeline-tags">
                 <span class="timeline-tag t-budget">תקציב</span>
                 <span class="timeline-tag t-partnerships">שותפויות</span>
@@ -803,13 +946,28 @@
       </div>
     </section>
 
+    <!-- 8B. WRITING -->
+    <section class="writing" id="writing">
+      <div class="container">
+        <h2 class="section-title fade-up">מה אני כותב</h2>
+        <p class="section-subtitle fade-up">"מדינת היכולות": מאמרים ומסמכי יסוד על המדינה בעידן ה-AI, בשמי האישי.</p>
+        <div class="art-grid">
+          <a class="art" href="https://capabilitystate.org/articles/who-owns-the-freed-hour/"><h3>למי שייכת השעה שהתפנתה?</h3><p>ה-AI כבר חוסך זמן בשירות הציבורי. עכשיו צריך לקבוע מי מחליט מה עושים בו.</p></a>
+          <a class="art" href="https://capabilitystate.org/articles/who-moved-my-cheese-ai-organizational-change/"><h3>מי הזיז את הגבינה שלי?</h3><p>הבעיה כבר לא לבנות. הבעיה היא להזיז את המערכת.</p></a>
+          <a class="art" href="https://capabilitystate.org/articles/the-degree-an-agent-can-earn/"><h3>התואר שסוכן יכול לקבל</h3><p>סוכנים כבר יודעים להגיש עבודות. עכשיו צריך להחליט מה תואר מוכיח.</p></a>
+          <a class="art" href="https://capabilitystate.org/articles/the-national-asset-not-in-the-sea/"><h3>הנכס הלאומי שלא נמצא בים</h3><p>על נתוני הבריאות כבר אין ויכוח. השאלה אם נדע להפוך אותם להחלטות.</p></a>
+          </div>
+        <div class="mid"><a class="btn btn-navy" href="https://capabilitystate.org/">לכל המאמרים</a></div>
+      </div>
+    </section>
+
     <!-- 9. VISION -->
     <section class="vision" id="vision">
-      <div class="vision-bg" style="background-image: url('images/vision-2030.jpg');"></div>
+      <div class="vision-bg" style="background-image: url('assets/vision.jpg');"></div>
       <div class="container">
         <div class="vision-content fade-up">
-          <h2 class="section-title">האתגר הבא</h2>
-          <p>הממשלה עומדת בפני רגע מכריע. AI ישנה את כל מערכת ההפעלה של השירות הציבורי &mdash; מקבלת החלטות ועד שירות לאזרח. השאלה היא לא אם, אלא מי יוביל את זה ואיך. התשתית הזו נבנית כבר עכשיו, פרויקט אחרי פרויקט.</p>
+          <h2 class="section-title">האתגר הבא של המדינה</h2>
+          <p>הממשלה עומדת בפני רגע מכריע. AI ישנה את כל מערכת ההפעלה של השירות הציבורי - מקבלת החלטות ועד שירות לאזרח. השאלה היא לא אם, אלא איך עושים את זה נכון. התשתית הזו נבנית כבר עכשיו, פרויקט אחרי פרויקט.</p>
         </div>
       </div>
     </section>
@@ -822,54 +980,59 @@
 
         <div class="logos-row fade-up">
           <div class="logo-item">
-            <img src="images/partner-image2.png" alt="ביטוח לאומי">
+            <img loading="lazy" src="assets/logos/partner-image2.png" alt="ביטוח לאומי">
             <span>ביטוח לאומי</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-welfare.svg" alt="משרד הרווחה והביטחון החברתי">
+            <img loading="lazy" src="assets/logos/welfare.png" alt="משרד הרווחה והביטחון החברתי">
             <span>משרד הרווחה</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-health.svg" alt="משרד הבריאות">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21C5 15 3 12 3 8.500A4.500 4.500 0 0112 6a4.500 4.500 0 019 2.500C21 12 19 15 12 21z"/><path d="M12 9v6M9 12h6"/></svg>
             <span>משרד הבריאות</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-image3.png" alt="משרד האוצר">
+            <img loading="lazy" src="assets/logos/partner-image3.png" alt="משרד האוצר">
             <span>משרד האוצר</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-pmo.svg" alt="משרד ראש הממשלה">
+            <img loading="lazy" src="assets/logos/pmo.png" alt="משרד ראש הממשלה">
             <span>משרד רוה"מ</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-image1.png" alt="מערך הדיגיטל הלאומי">
+            <img loading="lazy" src="assets/logos/partner-image1.png" alt="מערך הדיגיטל הלאומי">
             <span>מערך הדיגיטל</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-image4.png" alt="שירות התעסוקה הישראלי">
+            <img loading="lazy" src="assets/logos/partner-image4.png" alt="שירות התעסוקה הישראלי">
             <span>שירות התעסוקה</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-image5.png" alt="ג׳וינט JDC">
+            <img loading="lazy" src="assets/logos/partner-image5.png" alt="ג׳וינט JDC">
             <span>ג&apos;וינט</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-innovation.png" alt="רשות החדשנות">
+            <img loading="lazy" src="assets/logos/partner-innovation.png" alt="רשות החדשנות">
             <span>רשות החדשנות</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-cbs.svg" alt="הלשכה המרכזית לסטטיסטיקה">
+            <img loading="lazy" src="assets/logos/cbs.png" alt="הלשכה המרכזית לסטטיסטיקה">
             <span>למ"ס</span>
           </div>
           <div class="logo-item">
-            <img src="images/partner-local-gov.svg" alt="מרכז השלטון המקומי">
+            <img loading="lazy" src="assets/logos/local-gov.svg" alt="מרכז השלטון המקומי">
             <span>שלטון מקומי</span>
           </div>
         </div>
 
         <div class="testimonials fade-up">
+          <div class="testimonial tcomp">
+            <p>"משרד מבקר המדינה מציין לחיוב את המהלכים שנוצרו לטובת שיתוף פעולה בין הגורמים האמונים על הטיפול בהזדקנות האוכלוסייה: פורום בר"ק..."</p>
+            <div class="testimonial-author"><a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-101.pdf" target="_blank" rel="noopener">מבקר המדינה, דוח ההיערכות להזדקנות, יוני 2026, עמוד 36</a></div>
+            <div class="testimonial-role">הדוח מונה שם עוד מהלכים, ומציין שהם אינם מחייבים את כל המשרדים.</div>
+          </div>
           <div class="testimonial">
-            <p>"יכולתו של אביעד להוביל תהליכי חדשנות דיגיטלית ואסטרטגית, לצד ניהול מערכות תקציביות מורכבות, מדגישה את כישוריו הניהוליים יוצאי הדופן. הוא משלב באופן ייחודי חשיבה אסטרטגית מורכבת עם יכולת ביצוע גבוהה. ממליץ עליו בחום רב לכל תפקיד בכיר הדורש הובלת שינויים מערכתיים"</p>
+            <p>"יכולתו של אביעד להוביל תהליכי חדשנות דיגיטלית ואסטרטגית, לצד ניהול מערכות תקציביות מורכבות, מדגישה את כישוריו הניהוליים יוצאי הדופן. הוא משלב באופן ייחודי חשיבה אסטרטגית עם יכולת ביצוע גבוהה. ממליץ עליו בחום רב לכל תפקיד בכיר הדורש הובלת שינויים מערכתיים"</p>
             <div class="testimonial-author">ינון אהרוני</div>
             <div class="testimonial-role">המנהל הכללי, משרד הרווחה והביטחון החברתי</div>
           </div>
@@ -891,7 +1054,7 @@
     <section class="cv-section section" id="cv">
       <div class="container">
         <h2 class="section-title fade-up">קורות חיים</h2>
-        <p class="section-subtitle fade-up">מסמך מקצועי מלא – ניתן לצפייה ולהורדה</p>
+        <p class="section-subtitle fade-up">מסמך מקצועי מלא - ניתן לצפייה ולהורדה</p>
 
         <!-- CV PREVIEW CARD -->
         <div class="cv-preview-card fade-up">
@@ -908,10 +1071,10 @@
             </div>
           </div>
           <div class="cv-preview-stats">
-            <div class="cv-preview-stat"><div class="cv-preview-num">700M ₪</div><div class="cv-preview-label">תקציב שנוהל</div></div>
-            <div class="cv-preview-stat"><div class="cv-preview-num">13</div><div class="cv-preview-label">פרויקטי AI פעילים</div></div>
-            <div class="cv-preview-stat"><div class="cv-preview-num">98%</div><div class="cv-preview-label">רשויות ברפורמת הביזור</div></div>
-            <div class="cv-preview-stat"><div class="cv-preview-num">12</div><div class="cv-preview-label">משרדי ממשלה</div></div>
+            <div class="cv-preview-stat"><div class="cv-preview-num">700M ₪</div><div class="cv-preview-label">היקף התקציב, כולל "מגן זהב" בקורונה</div></div>
+            <div class="cv-preview-stat"><div class="cv-preview-num">17</div><div class="cv-preview-label">פרויקטי AI ודיגיטל</div></div>
+            <div class="cv-preview-stat"><div class="cv-preview-num">98%</div><div class="cv-preview-label">מהרשויות הגישו תכנית</div></div>
+            <div class="cv-preview-stat"><div class="cv-preview-num">12</div><div class="cv-preview-label">משרדים וארגונים בפורום בר"ק</div></div>
           </div>
           <div class="cv-preview-actions">
             <a href="cv.html" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;">
@@ -977,10 +1140,12 @@
       <div style="margin: 14px 0;">
         <a href="https://www.linkedin.com/in/aviad-itzhaky-930b03254/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#0A66C2;color:#fff;padding:9px 22px;border-radius:50px;font-family:'Heebo',sans-serif;font-size:0.9rem;font-weight:700;text-decoration:none;">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn – אביעד יצחקי
+          LinkedIn - אביעד יצחקי
         </a>
       </div>
+      <p style="margin-bottom:8px"><a class="fl" href="https://avi1840.github.io/btl-projects-2026/">הפרויקטים</a><a class="fl" href="https://capabilitystate.org/">המאמרים</a><a class="fl" href="en/index.html">English</a></p>
       <p>&copy; 2026 אביעד יצחקי. כל הזכויות שמורות.</p>
+      <p class="foot-note">אתר אישי של אביעד יצחקי. אינו אתר רשמי של המוסד לביטוח לאומי, והדברים בו הם על דעת הכותב. האתר אינו מכיל מידע על מבוטחים.</p>
     </div>
   </footer>
 
@@ -1151,9 +1316,9 @@
         window.location.href = 'mailto:Aviad1840@gmail.com?subject=' + subject + '&body=' + body;
         var btn = form.querySelector('.btn-submit');
         var originalText = btn.textContent;
-        btn.textContent = 'ההודעה נשלחה!';
+        btn.textContent = 'המייל נפתח, נשאר רק לשלוח';
         btn.style.background = 'var(--secondary)';
-        setTimeout(function() { btn.textContent = originalText; btn.style.background = ''; form.reset(); }, 3000);
+        setTimeout(function() { btn.textContent = originalText; btn.style.background = ''; }, 6000);
       };
 
       // Stagger animation delays
