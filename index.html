@@ -417,6 +417,14 @@
 .mv-d .mv-c{font-size:14.5px;margin:14px 0 0}@media(max-width:900px){.mv-w.mv-d{flex-direction:column;align-items:stretch;gap:18px}.mv-w.mv-d>a,.mv-w.mv-d>div{flex:none}}
 .moves h2{text-wrap:balance}.mv-nav{display:none}.mv{scroll-margin-top:84px}
 @media(max-width:640px){.mv-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 20px}.mv-nav a{display:flex;align-items:center;gap:9px;min-height:52px;padding:8px 12px;border-radius:14px;background:#fff;border:1.5px solid #cfd9e0;color:#1B2A4A;font:700 15.5px/1.25 Heebo,sans-serif;text-decoration:none;text-align:right}.mv-nav b{flex:0 0 26px;height:26px;border-radius:50%;background:#1B2A4A;color:#fff;display:grid;place-items:center;font-size:14px}}
+.nmv{background:var(--bg-light)}.nmv-top{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;font:800 17px Heebo,sans-serif;color:#0b6b63}
+.nmv-top span{border:1.5px dashed #0b6b63;border-radius:50px;padding:4px 14px;font-size:15px}.nmv .section-title{text-wrap:balance}.nmv .section-subtitle{max-width:740px;margin-bottom:36px}.nmv-name{text-align:center;font:800 23px/1.35 Heebo,sans-serif;color:#0b6b63;margin:-6px auto 14px;max-width:620px;text-wrap:balance}.nmv-c{text-align:center;margin:16px 0 0;font-size:15px;color:#5b6675}
+.nmv ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.nmv li{position:relative;background:#fff;border:1.5px solid #cfd9e0;border-top:5px solid var(--mva);border-radius:16px;padding:20px 22px;text-align:right}
+.nmv li:not(:last-child)::after{content:"\2190";position:absolute;left:-23px;top:50%;transform:translateY(-50%);font:900 20px/1 Heebo,sans-serif;color:#0b6b63}
+.nmv li b{display:block;font:900 30px/1.2 Heebo,sans-serif;color:#1B2A4A}.nmv h3{font:700 18px/1.35 Heebo,sans-serif;color:#0b6b63;margin:2px 0 8px}.nmv li p{font-size:16.5px;line-height:1.6;color:#3d4a5c;margin:0}
+.nmv-src{margin:26px 0 0;padding:20px 24px;border-radius:16px;background:#1B2A4A;color:#fff;font-size:17px;line-height:1.6;text-align:right}.nmv-src strong{display:block;color:var(--mva);font:800 17px Heebo,sans-serif;margin-bottom:4px}.nmv-src a{color:var(--mva);font-weight:700;white-space:nowrap}
+@media(max-width:800px){.nmv ol{grid-template-columns:1fr;gap:30px}.nmv li:not(:last-child)::after{content:"\2193";left:50%;top:auto;bottom:-26px;transform:translateX(-50%)}.nmv-src{padding:18px 20px}}
 .mvs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .mv{display:flex;flex-direction:column;background:linear-gradient(160deg,#1B2A4A,#0f1a2e);color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 30px rgba(15,26,46,.22);transition:transform .25s ease,box-shadow .25s ease}
 .mv:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(15,26,46,.32)}
@@ -683,6 +691,23 @@
         <div class="mv mv-w mv-d" id="digital"><a href="https://avi1840.github.io/btl-projects-2026/assets/decks/digital-aging-2024.pdf" target="_blank" rel="noopener"><img src="assets/digital-aging.jpg" alt="שער המצגת: דיגיטל עד 120, מהלך הדיגיטל להזדקנות מיטבית" width="720" height="405" loading="lazy"></a><div><span class="mv-k">האסטרטגיה שמחברת</span><h3>מהלך הדיגיטל להזדקנות מיטבית</h3><p>ניתחנו את אתגרי הזקנה ולאן העולם מתקדם בטכנולוגיה, ובנינו אסטרטגיה שמחברת ביניהם בחוכמה, לאתגרי הזדקנות האוכלוסייה בישראל ובעולם. והנה זה קורה: <a href="https://avi1840.github.io/btl-projects-2026/forum.html">פורום בר"ק</a>, <a href="https://avi1840.github.io/btl-projects-2026/reform.html">ביזור הסמכויות</a> ו<a href="https://avi1840.github.io/btl-projects-2026/basket.html">הסל האישי</a>, בשטח.</p><a class="mv-dk" href="https://avi1840.github.io/btl-projects-2026/assets/decks/digital-aging-2024.pdf" target="_blank" rel="noopener">המצגת מהכנס, ספטמבר 2024</a><p class="mv-c">הוצג בכנס הדו-שנתי ה-25 של האגודה הישראלית לגרונטולוגיה, ירושלים, ספטמבר 2024. עם רותם ארנרייך, נטלי גבאי, דפנה לווין ונופית פרייצייט.</p></div></div>
         <a class="mv mv-w" href="https://avi1840.github.io/btl-projects-2026/magen.html"><b>21</b><div><span class="mv-k">איפה זה התחיל</span><h3>מגן זהב</h3><small>פרויקטים לאומיים לאזרחים ותיקים, בקורונה</small><p>21 פרויקטים שהובלתי בקורונה, מהמיפוי ועד הסל שהגיע הביתה, ותקציב שמומש במלואו. משם צמחו התקציב הגמיש, האופטימיזציה והעבודה על נתונים משותפים.</p><div class="mv-f"><span class="mv-s">פעל ארצית, 2020 עד 2022</span><span class="mv-go">לסיפור המלא &larr;</span></div></div></a>
         <p class="fin"><b>"מגמלה לצמיחה" עלתה לגמר תחרות החדשנות הממשלתית 2026.</b> <a href="https://avi1840.github.io/btl-projects-2026/basket.html#video">לסרטון &larr;</a></p>
+      </div>
+    </section>
+
+    <!-- 2C. NEXT MOVE -->
+    <section class="nmv" id="manof">
+      <div class="container">
+        <p class="nmv-top">המהלך הבא <span>מודל בתכנון</span></p>
+        <h2 class="section-title">מנוף</h2>
+        <p class="nmv-name">המעבדה להון אנושי מוביל שינוי שנשאר ומשוכפל</p>
+        <p class="section-subtitle">המדינה כבר מחזיקה את האנשים שיודעים לשנות אותה. חסר מנגנון שנותן להם משימה וסמכות, ומשאיר את השינוי גם אחרי שהם ממשיכים הלאה.</p>
+        <ol>
+          <li><b>מאדם</b><h3>טאלנטים במקום טייטלים</h3><p>בכל משרד יש מי שכבר שינה משהו בלי שביקשו ממנו. בוחרים לפי זה, ולא לפי הדרגה.</p></li>
+          <li><b>למשימה</b><h3>בעיה אחת, עם סמכות לשנות</h3><p>מנהל שחתום על התוצאה, שותף טכנולוגי מהיום הראשון, ורשות לבטל שלב בתהליך.</p></li>
+          <li><b>לשיטה</b><h3>השינוי עובד בלי מי שהתחיל אותו</h3><p>קודם ביחידה אחת, ואז ביחידה נוספת. בלי זה, נשארנו עם עוד הצלחה של אדם אחד.</p></li>
+        </ol>
+        <p class="nmv-src"><strong>איך נדע אם זה נכשל</strong>אם אחרי המחזור הראשון אף שיטה לא עובדת ביחידה שנייה בלי מי שבנה אותה. מנוף עוד לא פעל, ובמאמר כתוב מה כבר הוכח במהלכים שהובלתי, ומה עוד לא. <a href="https://capabilitystate.org/articles/manof-who-changes-the-work/">למאמר המלא &larr;</a></p>
+        <p class="nmv-c">© אביעד יצחקי</p>
       </div>
     </section>
 
